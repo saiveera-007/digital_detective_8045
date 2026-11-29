@@ -22,3 +22,8 @@
 - [Mission 8](mission-08-final-report/README.md)
 
 I will complete, document, and commit each mission separately.
+
+## My Learning
+
+- I learned that Git commits save checkpoints of my project’s changes.
+- I learned that a branch lets me work on an update separately from `main`.
