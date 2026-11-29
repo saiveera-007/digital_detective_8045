@@ -19,3 +19,14 @@ I created the `update-about` branch, added a My Learning section to the root REA
 ### Task 6.3 — Pull Request
 
 I opened Pull Request #1 from `update-about` into `main`. GitHub showed no conflicts, and I left the pull request open for review.
+
+### Task 6.4 — Git glossary
+
+| **Term** | **Meaning** |
+|---|---|
+| ***Version control*** | **A way to record and review changes to files over time.** |
+| ***Repository*** | **A project folder and the change history Git tracks for it.** |
+| ***Staging*** | **Selecting changes to include in the next commit.** |
+| ***Commit*** | **A saved checkpoint of staged changes.** |
+| ***Branch*** | **A separate line of work in the repository.** |
+| ***Pull Request*** | **A proposal to review changes from one branch before merging them into another.** |
