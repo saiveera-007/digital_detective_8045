@@ -55,3 +55,7 @@ I read the DNS lookup results carefully and recorded the website’s returned ad
 ## 8. Evidence / files
 
 - `mission-07-networking/README.md`
+
+## 9. Commit details
+
+- `7d6be48` — Explain networking concepts and website communication
