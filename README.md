@@ -21,28 +21,4 @@
 - [Mission 7](mission-07-networking/README.md)
 - [Mission 8](mission-08-final-report/README.md)
 
-
-## Topics explored
-
-- Computer hardware, software, and the IPOS cycle
-- Terminal commands, files, command options, pipes, and package managers
-- Operating systems, processes, storage, paths, and permissions
-- Python programs, compilers, and interpreters
-- Binary, decimal, and hexadecimal numbers, plus text encoding
-- Git commits, branches, and Pull Requests
-- LAN, MAN, WAN, DNS, routers, protocols, and client-server communication
-
-## Run the number converter
-
-From the repository folder, run:
-
-```bash
-cd mission-05-numbers-data
-python3 number_converter.py
-```
-
-## What I learned
-
-I learned how computers process input and produce output, how programs use computer hardware, and how data can be represented as numbers. I also practised using Terminal and Git to organize and track my work, and learned how DNS and network protocols help a browser communicate with a website.
-
-I documented each mission in its own folder and committed its work separately as I completed it.
+I will complete, document, and commit each mission separately.
