@@ -110,4 +110,4 @@ I checked my calculations with Python and got help understanding the steps. Then
 
 ## 9. Commit details
 
-Commit message: Commit message: Completing the mission 5.
+Commit message: Completing the mission 5.
