@@ -13,7 +13,7 @@ Review the Digital Detective repository, make sure the mission work is documente
 ## 4. Mission status
 
 - Missions 0–5: completed and pushed to `main`.
-- Mission 6: documented on the `update-about` branch. Pull request #1 is open and has not been merged.
+- Mission 6: documented on the `update-about` branch. Pull request #1 was merged into `main`.
 - Mission 7: completed and pushed to `main`.
 - Mission 8: final review and report.
 
@@ -46,4 +46,4 @@ I checked the GitHub preview and commit history, then corrected the README detai
 
 ## 10. Commit details
 
-Commit message: `Complete final report and verify assignment submission`
+Commit message: `Update Mission 8 report after merging Mission 6`
